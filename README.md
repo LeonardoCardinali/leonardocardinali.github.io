@@ -1,6 +1,6 @@
 ## Hi there 👋
 
-This repo is my first try at creating a personal website using GitHub Pages!
+This repo is about my personal website using GitHub Pages!
 
 🔭 I’m currently working on filling and improving the web page.
 
