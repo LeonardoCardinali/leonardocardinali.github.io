@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Leonardo Cardinali</title>
+     <style>
+        @import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@700;900&display=swap');
+        :root {
+            --primary: #fbbf24;
+            --dark: #020617;
+            --light: #f8fafc;
+        }
+
+        body {
+            /* 1. Definisci il colore di fallback */
+            background-color: var(--light);
+            
+            /* 2. Carica l'immagine */
+            background-image: url('img/sfondo2.jpg');
+            
+            /* 3. Parametri di ripetizione e posizionamento */
+            background-repeat: no-repeat;
+            background-attachment: fixed;
+            background-position: center center;
+            background-size: cover; 
+            
+            font-family: ui-sans-serif, system-ui, sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            color: var(--light);
+        }
+        header {
+            /* Combinazione di immagine e overlay scuro per leggibilità */
+            background: linear-gradient(rgba(2, 6, 23, 0.7), rgba(2, 6, 23, 0.7)), 
+                        url('img/header-bg.jpg');
+            
+            background-size: cover;
+            background-position: center;
+            color: white;
+            padding: 5rem 2rem; /* Aumentato lo spazio verticale */
+            text-align: center;
+            border-bottom: 4px solid var(--primary);
+        }
+        
+        header h1 {
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 900;
+            font-size: 3.5rem; /* Dimensione massimizzata */
+            text-transform: uppercase;
+            letter-spacing: -1px; /* Compressione del kerning per look moderno */
+            margin: 0;
+            line-height: 1.1;
+        }
+        
+        header p {
+            font-family: ui-sans-serif, system-ui, sans-serif;
+            font-size: 1.2rem;
+            font-weight: 300;
+            letter-spacing: 2px;
+            margin-top: 1rem;
+            color: var(--primary); /* Colore giallo vibrante per il sottotitolo */
+        }
+        nav {
+            position: sticky;
+            top: 0;
+            background: white;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+            padding: 1rem;
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            z-index: 1000;
+        }
+        nav a {
+            text-decoration: none;
+            color: var(--dark);
+            font-weight: bold;
+        }
+        section {
+            padding: 4rem 2rem;
+            max-width: 1000px;
+            margin: auto;
+        }
+        h2 {
+            border-bottom: 2px solid var(--light);
+            padding-bottom: 0.5rem;
+            
+        }
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+        }
+        .card {
+            background: white;
+            padding: 1.5rem;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 1rem;
+        }
+        th, td {
+            text-align: left;
+            padding: 12px;
+            border-bottom: 1px solid #ddd;
+        }
+        .media-container img, .media-container video {
+            width: 100%;
+            border-radius: 8px;
+        }
+    </style> 
+</head>
+<body>
+
+<header>
+    <h1>Leonardo Cardinali</h1>
+    <p>Biomedical & Electrical Engineering PhD</p>
+</header>
+
+<section>
+    <h2>Scientific Research</h2>
+    <div class="card">
+        <font color="black">
+        <h3>Journal Publications</h3>
+        <ul>
+            <li><strong>Microwave Imaging for Parkinson’s Disease Detection: A Phantom-Based Feasibility Study Using Temperature-Controlled Dielectric Variations</strong> </li>(Sensors, 2025) <a href="https://doi.org/10.3390/s25247562">LINK</a> </li>
+            <li><strong>Early Detection of Alzheimer’s Disease via Machine Learning-Based Microwave Sensing: An Experimental Validation</strong> </li>(Sensors, 2025) <a href="https://doi.org/10.3390/s25092718">LINK</a> </li>
+            <li><strong>Gaming for training voluntary control of pupil size</strong> </li>(Electronics, 2022) <a href="https://doi.org/10.3390/electronics11223713">LINK</a> </li>
+        </ul>
+        <h3>Conferences</h3>
+        <ul>
+            <li><strong>Differential Permittivity Modeling in Biological Phantoms via Water Temperature Control</strong> </li>(IEEE/ICEAA 2025, Palermo) <a href="https://doi.org/10.1109/ICEAA65662.2025.11305745">LINK</a> </li>
+            <li><strong>Early Detection of Alzheimer’s Disease via Microwave Sensing Technique Applied to the Neck</strong> </li>(IEEE/URSI 2024, Meloneras) <a href="https://doi.org/10.46620/URSIATRASC24/HMZB1465">LINK</a> </li>
+            <li><strong>Playing Jazz with the Pupil Accommodative Response: A Novel Unexplored Pupil-Based Interaction Mode</strong> </li>(CHIRA 2024, Porto) <a href="https://doi.org/10.1007/978-3-031-83845-3_11">LINK</a> </li>
+            <li><strong>A microwave sensing system enhanced by a machine learning algorithm for alzheimer’s disease early detection</strong> </li>(IEEE/CAMA 2023, Genova) <a href="https://doi.org/10.1109/CAMA57522.2023.10352785">LINK</a> </li>
+            <li><strong>A machine learning approach to microwave sensing for non-invasive Alzheimer's disease early detection</strong> </li>(IEEE/MetroXRAINE 2023, Milano) <a href="https://doi.org/10.1109/MetroXRAINE58569.2023.10405555">LINK</a> </li>
+        </ul>
+        </font>  
+    </div>  
+</section>
+
+<section>
+    <h2>Curriculum Vitae</h2>
+    <p>Download my updated CV:</p>
+    <a href="CV_LeonardoCardinali_ENG.pdf" class="card" style="display:inline-block; text-decoration:none;">
+        📥 Download CV (PDF)
+    </a>
+</section>
+
+<footer>
+    <p style="text-align:center; padding: 2rem;">© 2026 | Creato con GitHub Pages</p>
+</footer>
+
+</body>
+</html>
